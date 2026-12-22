@@ -635,6 +635,10 @@ img.ck{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;
 /* Pas de curseur de texte clignotant hors des champs de saisie */
 body{caret-color:transparent}
 input,textarea,[contenteditable]{caret-color:auto}
+/* Menu : bordeaux plein */
+.nav-links a{color:var(--choco);opacity:1;font-weight:600}
+.nav-links a{transition:color 160ms ease}
+@media (hover:hover) and (pointer:fine){.nav-links a:hover{color:var(--rose-deep)}}
 /* Réduction des animations : on garde les fondus, on retire les déplacements */
 .spot-label{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){
