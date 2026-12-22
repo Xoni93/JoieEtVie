@@ -628,6 +628,9 @@ img.ck{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;
 /* Petites étiquettes (eyebrow) : meilleur contraste */
 .eyebrow{background:var(--choco);color:#fbf5f1;box-shadow:none;font-weight:700;font-size:.78rem;letter-spacing:.08em;padding:.55em 1.1em}
 .c-number .eyebrow{background:#f1ddd8;color:var(--choco);box-shadow:none}
+/* Pas de curseur de texte clignotant hors des champs de saisie */
+body{caret-color:transparent}
+input,textarea,[contenteditable]{caret-color:auto}
 /* Réduction des animations : on garde les fondus, on retire les déplacements */
 .spot-label{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){
