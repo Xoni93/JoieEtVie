@@ -676,7 +676,7 @@ img.ck{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;
       <div class="meta">
         <div><b>18</b>parfums</div>
         <div><b><small style="font-size:.55em;font-weight:600">dès </small>3,90 €</b>le cookie</div>
-        <div><b>+1 offert</b>dans chaque box</div>
+        <div><b><small style="font-size:.55em;font-weight:600">jusqu'à </small>+2</b>offerts par box</div>
       </div>
     </div>
     <div class="hero-stage" id="heroStage">
@@ -698,7 +698,7 @@ img.ck{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;
       <div class="step" data-reveal>
         <div class="num">01</div>
         <div class="ico" data-cookie="mms"></div>
-        <div><h3>Choisissez</h3><p>Une box de 8 ou 12 cookies, avec 1 ou 2 cookies offerts. Mélangez les parfums comme vous voulez.</p></div>
+        <div><h3>Choisissez</h3><p>8 ou 12 cookies au choix, + 1 ou 2 offerts. Mélangez les parfums comme vous voulez.</p></div>
       </div>
       <div class="step" data-reveal style="transition-delay:.12s">
         <div class="num">02</div>
@@ -729,7 +729,7 @@ img.ck{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;
       <button class="btn btn-dark" id="spotAdd">Ajouter au panier</button>
     </div>
     <div class="spot-progress"><i id="spotBar"></i></div>
-    <a class="spot-skip" href="#specialites">Passer ↓</a>
+    <a class="spot-skip" href="#specialites">Passer les parfums ↓</a>
   </div>
 </section>
 
@@ -738,7 +738,7 @@ img.ck{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;
     <div class="sec-head" data-reveal>
       <span class="pill eyebrow">Spécialités</span>
       <h2>Pour les grandes<br><span class="hl">occasions.</span></h2>
-      <p>Anniversaire, fête, ou juste une très grosse envie : voici nos créations à partager.</p>
+      <p>Anniversaire, fête ou juste une très grosse envie : voici nos créations à partager.</p>
     </div>
     <div class="specials">
       <div class="card c-number" data-reveal>
@@ -840,9 +840,9 @@ img.ck{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;
     <div data-reveal style="transition-delay:.15s">
       <span class="pill eyebrow">Notre histoire</span>
       <h2>Deux passionnés,<br><span class="hl">un four,</span><br>beaucoup de beurre.</h2>
-      <p>Joie et Vie, c'est l'histoire de Ioana et Vincent, deux amoureux de cuisine et de douceurs qui ont voulu partager leur idée du cookie parfait.</p>
-      <p>Des recettes généreuses, des saveurs authentiques et une texture moelleuse, avec un vrai goût. Chaque cookie est façonné à la main.</p>
-      <div class="values"><span>Artisanal</span><span>Généreux</span><span>Fait main</span><span>Option vegan & sans gluten</span></div>
+      <p>Joie et Vie, c'est l'histoire de Ioana et Vincent, deux amoureux de la cuisine et de douceurs qui ont voulu partager leur idée du cookie parfait.</p>
+      <p>Des recettes généreuses, des saveurs authentiques et une texture moelleuse. Chaque cookie est façonné à la main.</p>
+      <div class="values"><span>Local</span><span>Généreux</span><span>Fait main</span><span>Option vegan & sans gluten</span></div>
     </div>
   </div>
 </section>
@@ -850,7 +850,7 @@ img.ck{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;
 <footer>
   <div class="wrap">
     <h2 data-reveal>Une petite <span class="hl">faim&nbsp;?</span></h2>
-    <p class="sub">Votre box vous attend à l'atelier.</p>
+    <p class="sub">Composez-la, on la prépare pour vous.</p>
     <div class="center"><a href="#box" class="btn btn-dark">Composer ma box →</a></div>
     <div class="pile" id="pile"></div>
     <div class="foot-grid">
@@ -876,7 +876,7 @@ const FLAVORS = [
  {id:'original',name:"L'Original",price:3.9,dough:'#d9a462',chips:['#3b2014','#4a2a1a'],bg:'#f8e4c9',desc:"Le classique : pâte dorée, grosses pépites de chocolat, cœur fondant."},
  {id:'triple',name:'Le Triple Chocolat',price:3.9,dough:'#5c3424',chips:['#f3e6d4','#b0703f','#1f100a'],bg:'#ead3c6',desc:"Pâte au cacao intense et morceaux de chocolat fondants. Pour les vrais amateurs."},
  {id:'noir',name:'Le Chocolat Noir Fleur de Sel',price:3.9,dough:'#cf9556',chips:['#24130c'],flakes:'#ffffff',bg:'#efe1d1',desc:"Un grand carré de chocolat noir fondu et des cristaux de fleur de sel."},
- {id:'sarrasin',name:'Le Sarrasin Vegan & sans Gluten',price:3.9,dough:'#a97a4f',chips:['#2b170e'],seeds:true,bg:'#e9ddcc',desc:"Farine de sarrasin, sans produit animal, sans gluten, et toujours aussi gourmand."},
+ {id:'sarrasin',name:'Le Sarrasin vegan & sans gluten',price:3.9,dough:'#a97a4f',chips:['#2b170e'],seeds:true,bg:'#e9ddcc',desc:"Farine de sarrasin, sans produit animal, sans gluten, et toujours aussi gourmand."},
  {id:'matcha',name:'Le Matcha',price:3.9,dough:'#a9bf72',chips:['#fbf3e2'],bg:'#e3efd0',desc:"Thé vert matcha et chocolat blanc. Doux, frais, addictif."},
  {id:'caramel',name:'Le Caramel Beurre Salé',price:4.5,dough:'#d8a262',chips:['#b8682a'],drizzle:'#c7782f',bg:'#f9dfbf',desc:"Un filet de caramel au beurre salé sur une pâte bien dorée."},
  {id:'nutella',name:'Le Nutella',price:4.5,dough:'#9a6340',chips:['#3b2014'],blob:'#5a3020',bg:'#edd6c4',desc:"Une généreuse couche de Nutella et un biscuit croquant posé dessus."},
@@ -1012,7 +1012,7 @@ document.getElementById('numInput').addEventListener('input',e=>{e.target.value=
 document.getElementById('numAdd').onclick=()=>{const v=document.getElementById('numInput').value;if(!v){$('numInput').focus();return toast("Tapez votre chiffre d'abord")}addToCart({key:'num-'+v,name:'Number Cookie « '+v+' »',price:49.9,thumb:'num5',sub:'Environ 30 cm'})};
 document.querySelectorAll('[data-add="maxi"]').forEach(b=>b.onclick=()=>addToCart({key:'maxi',name:'Le Maxi Cookie 1 kg',price:39,thumb:'maxi',sub:'À partager'}));
 let gift=30;document.querySelectorAll('#giftAmounts .chip').forEach(c=>c.onclick=()=>{gift=+c.dataset.v;document.querySelectorAll('#giftAmounts .chip').forEach(x=>x.classList.toggle('on',x===c))});
-document.getElementById('giftAdd').onclick=()=>addToCart({key:'gift-'+gift,name:'Carte cadeau '+gift+' €',price:gift,thumb:'gift',sub:'Envoyée par e-mail'});
+document.getElementById('giftAdd').onclick=()=>addToCart({key:'gift-'+gift,name:'Carte cadeau '+gift+' €',price:gift,thumb:'gift',sub:'À retirer à l\'atelier'});
 
 /* ===================== BOX BUILDER ===================== */
 let boxSize=9,boxItems=[];
@@ -1158,7 +1158,7 @@ function renderCO(){
   m.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeAll);
   const back=$('coBack');if(back)back.onclick=()=>{save();co.step--;renderCO()};
   $('coNext').onclick=()=>{
-    if(co.step===2){save();let ok=true;$('fName').classList.toggle('err',!co.name.trim());$('fPhone').classList.toggle('err',co.phone.replace(/\D/g,'').length<10);if(!co.name.trim()||co.phone.replace(/\D/g,'').length<10)return toast('Prénom et téléphone requis')}
+    if(co.step===2){save();let ok=true;$('fName').classList.toggle('err',!co.name.trim());$('fPhone').classList.toggle('err',co.phone.replace(/\D/g,'').length<10);if(!co.name.trim()||co.phone.replace(/\D/g,'').length<10)return toast('Indiquez votre prénom et votre téléphone.')}
     co.step++;renderCO();
   };
 }
