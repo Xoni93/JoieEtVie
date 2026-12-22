@@ -954,7 +954,7 @@ document.getElementById('logoDot').innerHTML=cookieSVG(BY.kinder,3);
 document.querySelectorAll('[data-cookie]').forEach(el=>el.innerHTML=cookieSVG(BY[el.dataset.cookie],1));
 document.getElementById('heroTray').innerHTML=['kinder','brownie','nutella','snickers'].map((k,i)=>cookieSVG(BY[k],i+10)).join('');
 const stage=document.getElementById('heroStage');
-[['f1','caramel',-.08,.05],['f2','dubai',-.12,-.08],['f3','raffaello',-.04,.05]].forEach(([c,k,sp,rs])=>{const d=document.createElement('div');d.className='float '+c;d.dataset.sp=sp;d.dataset.rs=rs;d.innerHTML=cookieSVG(BY[k],5);stage.appendChild(d)});
+[['f1','caramel',-.08,.05],['f2','dubai',-.12,-.08],['f3','raffaello',-.06,.06]].forEach(([c,k,sp,rs])=>{const d=document.createElement('div');d.className='float '+c;d.dataset.sp=sp;d.dataset.rs=rs;d.innerHTML=cookieSVG(BY[k],5);stage.appendChild(d)});
 for(let i=0;i<14;i++){const c=document.createElement('i');c.className='crumb float';const s=4+Math.random()*9;Object.assign(c.style,{width:s+'px',height:s*.8+'px',left:Math.random()*100+'%',top:Math.random()*100+'%',filter:'none'});c.dataset.sp=(Math.random()-.5)*.4;c.dataset.rs=Math.random();stage.appendChild(c)}
 document.getElementById('marquee').innerHTML=[0,1].map(()=>`<span>${FLAVORS.map(f=>f.name.replace(/^(Le |L')/,'')).join('<i></i>')}<i></i></span>`).join('');
 document.getElementById('maxiVisual').innerHTML=cookieSVG({...BY.original,id:'maxi'},2);
@@ -988,7 +988,7 @@ document.getElementById('spotAdd').onclick=()=>{const f=SPOT[cur];addToCart({key
 
 function onScroll(){
   const y=window.scrollY;
-  if(!RM)floats.forEach(el=>{el.style.transform=`translateY(${y*el.dataset.sp}px) rotate(${y*el.dataset.rs}deg)`});
+  if(!RM){const k=innerWidth>=900?3.2:1;floats.forEach(el=>{el.style.transform=`translateY(${y*el.dataset.sp*k}px) rotate(${y*el.dataset.rs*(k>1?1.8:1)}deg)`})}
   const r=spot.getBoundingClientRect(),total=Math.max(1,spot.offsetHeight-document.querySelector(".spot-sticky").offsetHeight);
   const p=Math.min(1,Math.max(0,-r.top/total));
   setSpot(Math.min(N-1,Math.floor(p*N)));
