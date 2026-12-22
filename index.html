@@ -619,6 +619,12 @@ img.ck{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;
 /* Pop du bouton panier plus discret */
 @keyframes pop{40%{transform:scale(1.08)}}
 .cart-fab.pop{animation:pop 300ms var(--ease)}
+/* Étapes : 3 cartes bordeaux, titres alignés */
+.step,.step:nth-child(2),.step:nth-child(3){background:var(--choco);color:#f1ddd8;border-color:transparent}
+.step h3{color:#fbf5f1}
+.step p{color:#ecc9cf}
+.step .num{color:#e7a9b4!important}
+@media (min-width:821px){.step{justify-content:flex-start}.step .ico{margin-bottom:48px}}
 /* Réduction des animations : on garde les fondus, on retire les déplacements */
 .spot-label{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){
