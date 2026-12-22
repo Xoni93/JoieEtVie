@@ -493,7 +493,7 @@ footer{background:var(--rose)}
 /* ==================== ÉCRAN DE CHARGEMENT · COOKIE CROQUÉ ==================== */
 body.loading{overflow:hidden}
 body.loading .hero *{animation-play-state:paused!important}
-#loader{position:fixed;inset:0;z-index:200;background:var(--creme);display:grid;place-items:center;animation:ldFail .4s 5s forwards}
+#loader{position:fixed;inset:0;z-index:200;background:#f0ddd6;display:grid;place-items:center;animation:ldFail .4s 5s forwards}
 @keyframes ldFail{to{opacity:0;visibility:hidden}}
 #loader .ld-wrap{position:relative;width:min(56vw,240px);aspect-ratio:1;display:grid;place-items:center}
 #loader .ld-cookie{width:100%;height:100%;transform:scale(.6);opacity:0;filter:drop-shadow(0 22px 26px rgba(90,30,43,.22))}
@@ -1188,7 +1188,7 @@ function renderCO(){
   let chips='';for(let i=0;i<16;i++){const[x,y]=inDisc(r,66);const d=Math.hypot(x-100,y-100);if(d<44&&Math.abs(y-100)<30)continue;const white=i%3!==0;
     chips+=`<path d="${blob(r,x,y,4.2+r()*3.2,6,1.8)}" fill="${white?'#e2c3b6':'#8f4452'}" transform="translate(0 1.2)"/><path d="${blob(r,x,y,4+r()*3,6,1.6)}" fill="${white?'#fffaf3':'#b5546a'}"/>`}
   let cracks='';for(let i=0;i<7;i++){const[x,y]=inDisc(r,64),a=r()*6.28,l=10+r()*14;if(Math.hypot(x-100,y-100)<40)continue;cracks+=`<path d="M${x.toFixed(1)} ${y.toFixed(1)}q${(Math.cos(a)*l/2+3).toFixed(1)} ${(Math.sin(a)*l/2-3).toFixed(1)} ${(Math.cos(a)*l).toFixed(1)} ${(Math.sin(a)*l).toFixed(1)}" stroke="#c4898a" stroke-width="2" fill="none" stroke-linecap="round" opacity=".55"/>`}
-  const LDK=(new URLSearchParams(location.search).get('cookie')==='kinder')?'kinder':'original';
+  const LDK='kinder';
   host.innerHTML=`<svg viewBox="0 0 200 200" aria-hidden="true"><defs>
     <mask id="ldm" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/>
       ${BITES.map((b,i)=>b.map(c=>`<circle class="bt${i}" cx="${c.cx.toFixed(1)}" cy="${c.cy.toFixed(1)}" r="0" data-r="${c.r}" fill="#000"/>`).join('')).join('')}
